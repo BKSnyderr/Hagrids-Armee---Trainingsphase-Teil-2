@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "projekt_hagrid_teil2/1.0.0": {
+        "runtime": {
+          "projekt_hagrid_teil2.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "projekt_hagrid_teil2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

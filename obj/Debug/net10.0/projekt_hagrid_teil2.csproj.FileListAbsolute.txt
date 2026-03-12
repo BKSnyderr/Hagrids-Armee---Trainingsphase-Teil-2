@@ -1,0 +1,14 @@
+E:\Projekte\c_sharp\projekt_hagrid_teil2\bin\Debug\net10.0\projekt_hagrid_teil2.exe
+E:\Projekte\c_sharp\projekt_hagrid_teil2\bin\Debug\net10.0\projekt_hagrid_teil2.deps.json
+E:\Projekte\c_sharp\projekt_hagrid_teil2\bin\Debug\net10.0\projekt_hagrid_teil2.runtimeconfig.json
+E:\Projekte\c_sharp\projekt_hagrid_teil2\bin\Debug\net10.0\projekt_hagrid_teil2.dll
+E:\Projekte\c_sharp\projekt_hagrid_teil2\bin\Debug\net10.0\projekt_hagrid_teil2.pdb
+E:\Projekte\c_sharp\projekt_hagrid_teil2\obj\Debug\net10.0\projekt_hagrid_teil2.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projekte\c_sharp\projekt_hagrid_teil2\obj\Debug\net10.0\projekt_hagrid_teil2.AssemblyInfoInputs.cache
+E:\Projekte\c_sharp\projekt_hagrid_teil2\obj\Debug\net10.0\projekt_hagrid_teil2.AssemblyInfo.cs
+E:\Projekte\c_sharp\projekt_hagrid_teil2\obj\Debug\net10.0\projekt_hagrid_teil2.csproj.CoreCompileInputs.cache
+E:\Projekte\c_sharp\projekt_hagrid_teil2\obj\Debug\net10.0\projekt_hagrid_teil2.dll
+E:\Projekte\c_sharp\projekt_hagrid_teil2\obj\Debug\net10.0\refint\projekt_hagrid_teil2.dll
+E:\Projekte\c_sharp\projekt_hagrid_teil2\obj\Debug\net10.0\projekt_hagrid_teil2.pdb
+E:\Projekte\c_sharp\projekt_hagrid_teil2\obj\Debug\net10.0\projekt_hagrid_teil2.genruntimeconfig.cache
+E:\Projekte\c_sharp\projekt_hagrid_teil2\obj\Debug\net10.0\ref\projekt_hagrid_teil2.dll
